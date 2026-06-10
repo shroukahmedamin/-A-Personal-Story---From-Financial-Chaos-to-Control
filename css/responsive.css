@@ -1,0 +1,107 @@
+
+@media (max-width:1024px) {
+    
+.layout{  display: grid;
+  grid-template-columns: repeat(7 ,1fr);
+  grid-template-rows:   repeat(5,0.2fr) repeat(3 ,0.5fr);
+  gap: 1rem;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "sidebar top-bar top-bar top-bar top-bar top-bar top-bar"
+    "sidebar card1 card1 card2 card2 card3 card3"
+    "sidebar activities activities activities income income income"
+    "sidebar transactions transactions transactions transactions transactions transactions"
+    "sidebar bills bills bills summary summary summary"
+    "sidebar budget budget budget payment payment payment"
+    "sidebar budget budget budget . . ."
+    "sidebar . . . . . .";
+}
+
+.sidebar {
+    
+     grid-area: sidebar; }
+     .sidebar .icon-title,
+     .sidebar span{
+        display: none;
+     }
+
+.card1 { grid-area: card1; }
+
+.card2 { grid-area: card2; }
+
+.card3 { grid-area: card3; }
+
+.top-bar { grid-area: top-bar; }
+
+.activities { grid-area: activities; }
+
+.income { grid-area: income; }
+
+.transactions { grid-area: transactions; }
+
+.bills { grid-area: bills; }
+
+.summary { grid-area: summary; }
+
+.budget { grid-area: budget; }
+
+.payment { grid-area: payment; }
+
+}
+
+
+
+
+
+@media (max-width:640px) {
+    
+.layout{  display: grid;
+  grid-template-columns: repeat(2 ,1fr);
+  grid-template-rows:   repeat(11,0.2fr);
+  gap: 1rem;
+  grid-auto-flow: row;
+  grid-template-areas:
+    " top-bar top-bar "
+    " card1 card1 "
+    "card2 card2 "
+    "card3 card3"
+    " activities activities "
+    "income income "
+    " transactions transactions"
+    " bills bills "
+    " summary summary "
+    " budget budget"
+    " payment payment"
+    
+    ;
+}
+
+.sidebar {
+    display: none;
+     }
+
+
+.card1 { grid-area: card1;
+font-size: 1rem; }
+
+.card2 { grid-area: card2; }
+
+.card3 { grid-area: card3; }
+
+.top-bar { grid-area: top-bar; }
+
+.activities { grid-area: activities; }
+
+.income { grid-area: income; }
+
+.transactions { grid-area: transactions; }
+
+.bills { grid-area: bills; }
+
+.summary { grid-area: summary; }
+
+.budget { grid-area: budget; }
+
+.payment { grid-area: payment; }
+
+    }
